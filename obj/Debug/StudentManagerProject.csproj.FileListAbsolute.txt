@@ -1,0 +1,11 @@
+C:\Users\LENOVO\Desktop\WinForm\StudentManagerProject\bin\Debug\StudentManagerProject.exe.config
+C:\Users\LENOVO\Desktop\WinForm\StudentManagerProject\bin\Debug\StudentManagerProject.exe
+C:\Users\LENOVO\Desktop\WinForm\StudentManagerProject\bin\Debug\StudentManagerProject.pdb
+C:\Users\LENOVO\Desktop\WinForm\StudentManagerProject\obj\Debug\StudentManagerProject.csproj.AssemblyReference.cache
+C:\Users\LENOVO\Desktop\WinForm\StudentManagerProject\obj\Debug\StudentManagerProject.Form1.resources
+C:\Users\LENOVO\Desktop\WinForm\StudentManagerProject\obj\Debug\StudentManagerProject.Properties.Resources.resources
+C:\Users\LENOVO\Desktop\WinForm\StudentManagerProject\obj\Debug\StudentManagerProject.csproj.GenerateResource.cache
+C:\Users\LENOVO\Desktop\WinForm\StudentManagerProject\obj\Debug\StudentManagerProject.csproj.CoreCompileInputs.cache
+C:\Users\LENOVO\Desktop\WinForm\StudentManagerProject\obj\Debug\StudentManagerProject.exe
+C:\Users\LENOVO\Desktop\WinForm\StudentManagerProject\obj\Debug\StudentManagerProject.pdb
+C:\Users\LENOVO\Desktop\WinForm\StudentManagerProject\obj\Debug\StudentManagerProject.exe.config
